@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMADIX & Co - Variedad de termos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+      integrity="sha512-papfYzC6+Q0SJNlT+Y5P5j+5+lPO+J8n+9y2z5GVbT1D6C2zsh0B1r1xpuvC1fOZB1s3i5j2D8Q1sYlE1tWZgw==" 
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand h1 mb-0" href="#">AMADIX & Co</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pedido">Pedido</a></li>
+                <li class="nav-item"><a class="nav-link" href="#carrito">Carrito</a></li>
+                <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container my-5">
+
+    <!-- Header -->
+    <header class="text-center py-5">
+        <h1 class="display-2 fw-bold titulo-principal">AMADIX & Co</h1>
+        <p class="lead mb-4">Termos a tu estilo. Diseños exclusivos.</p>
+        <img src="img/Prueba3.jpeg" alt="Termo AMADIX & CO" style="height: 250px;" class="img-fluid mt-4 rounded shadow-sm">
+    </header>
+
+    <!-- Banner -->
+  <section id="banner" class="p-3 rounded shadow-sm text-center my-4">
+    <p class="mb-0 fw-bold">
+        ¡Nueva colección disponible! Estrena esta temporada.
+    </p>
+
+    <button id="btnPromo" class="btn btn-sm btn-outline-primary mt-2">
+        Ver Promoción del Día
+    </button>
+
+    <!-- Mensaje oculto -->
+    <div id="promoMsg" class="alert alert-success mt-3 d-none">
+        🎉 "¡Promoción especial de viernes! 🤩En la compra de hoy, incluye un llavero a crochet de regalo... 🎁 
+        #Amadix&Co #Crochet #Regalo"
+    </div>
+</section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="my-5">
+        <h2 class="h3 mb-4 text-center fw-bold text-primary">Catálogo de Termos</h2>
+        <div id="catalogoGrid" class="row g-4">
+            <div class="col-12 text-center">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Cargando productos...</span>
+                </div>
+                <p class="text-muted mt-2">Cargando nuestros estilos más recientes...</p>
+            </div>
+        </div>
+    </section>
+
+   <!-- Carrito -->
+<section id="carrito" class="my-5 p-4 rounded bg-white shadow-sm border">
+    <h3 class="h4 mb-3 fw-bold text-dark">🛒 Carrito de Compras</h3>
+
+    <div id="mensajeAccion" class="alert alert-light text-center">
+        ¡Empieza a agregar productos! 🛍️
+        <label for="nombreCliente" class="form-label">¡Manda captura de tu pedido al número de WhatsApp!</label>
+    </div>
+
+    <ul id="listaCarrito" class="list-group">
+        <li class="list-group-item text-muted" id="carritoVacio">
+            Carrito vacío
+        </li>
+    </ul>
+
+    <div class="d-grid mt-3">
+        <button id="btnEliminar" type="button" class="btn btn-danger btn-sm" disabled>
+            <i class="bi bi-trash-fill me-1"></i>
+            Eliminar Último Producto
+        </button>
+    </div>
+
+    <!-- BOTÓN COMPRAR -->
+    <div class="d-grid mt-3">
+        <button id="btnComprar" type="button" class="btn btn-success">
+            Comprar por WhatsApp
+        </button>
+    </div>
+</section>
+
+    <!-- Pedido -->
+    <section id="pedido" class="my-5 p-4 rounded bg-white shadow">
+        <h2 class="h3 mb-4 fw-bold text-primary">Generar Pedido de crochet 🧶</h2>
+        <form id="formPedido" class="row g-3">
+            <div class="col-md-6">
+                <label for="nombreCliente" class="form-label">Nombre</label>
+                <input type="text" id="nombreCliente" name="nombre" class="form-control" placeholder="Tu nombre">
+            </div>
+            <div class="col-md-6">
+                <label for="selModelo" class="form-label">Modelo</label>
+                <input type="text" id="selModelo" name="modelo" class="form-control" placeholder="Modelo de preferencia, animal, flor, etc.">
+            </div>
+            <div class="col-md-6">
+                <label for="selTalla" class="form-label">Tamaño</label>
+                <select id="selTalla" class="form-select">
+                    <option value="" disabled selected>Selecciona tamaño</option>
+                    <option value="Pequeño">Pequeño</option>
+                    <option value="Mediano">Mediano</option>
+                    <option value="Grande">Grande</option>
+                </select>
+            </div>
+             <div class="col-md-6">
+                <label for="cNombre" class="form-label">Especifica el tamaño ( cm )</label>
+                <input type="text" id="cNombre" name="nombre" class="form-control" placeholder="Tamaño en cm">
+            </div>
+            <div class="col-md-6">
+                <label for="cNombre" class="form-label">Color</label>
+                <input type="text" id="cNombre" name="nombre" class="form-control" placeholder="Color de preferencia">
+            </div>
+            <div class="col-12 mt-4 d-flex justify-content-end">
+                <button type="submit" class="btn btn-primary me-2">Generar Resumen</button>
+                <button type="reset" class="btn btn-outline-secondary">Limpiar Pedido</button>
+            </div>
+              <div class="col-md-6">
+              <label for="nombreCliente" class="form-label label-negrita">¡Cotiza el precio mediante WhatsApp y mándanos tu modelo!</label>
+            </div>
+        </form>
+        <div class="tab-pane fade" id="pills-resumen">
+            <div id="resumenPedido" class="p-3 bg-light rounded border mt-4">
+                <h4 class="h5 mb-3 text-secondary">Resumen para: <span id="outNombre" class="text-dark fw-bold">—</span></h4>
+                <ul id="outLista" class="list-unstyled list-group list-group-flush mb-4">
+                    <li class="text-muted">Aún no has generado tu pedido.</li>
+                </ul>
+                <div class="d-flex justify-content-between align-items-center border-top pt-3">
+                    <strong class="h5 mb-0 text-dark">TOTAL ESTIMADO:</strong>
+                    <strong class="h5 mb-0 text-dark">¡Mandar mensaje a WhatsApp para cotizar el precio!</strong>
+                </div>
+                <div class="d-grid gap-2 mt-4">
+                    <button id="btnConfirmar" type="button" class="btn btn-success btn-lg" disabled>
+                        <i class="bi bi-bag-check-fill me-2"></i> Confirmar y Pagar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Contacto -->
+<section id="contacto" class="my-5 p-4 rounded bg-white border shadow-sm">
+    <h3 class="h5 mb-3 text-center">Contacto</h3>
+    <form id="formContacto" class="mx-auto" style="max-width: 500px;">
+        <div class="mb-3">
+            <label for="cNombre" class="form-label">Nombre</label>
+            <input type="text" id="cNombre" name="nombre" class="form-control" placeholder="Tu nombre">
+        </div>
+        <div class="mb-3">
+            <label for="cMensaje" class="form-label">Mensaje</label>
+            <textarea id="cMensaje" class="form-control" rows="4" placeholder="¿En qué podemos ayudar? ¿Tienes alguna duda?"></textarea>
+        </div>
+        <!-- Botones centrados -->
+        <div class="d-flex justify-content-center gap-2">
+            <button type="submit" class="btn btn-contacto btn-sm fw-bold">💬 Enviar</button>
+            <button type="reset" class="btn btn-outline-secondary btn-sm">Limpiar</button>
+        </div>
+        
+    </form>
+</section>
+
+
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="my-5">
+        <h3 class="h5 mb-3">Testimonios</h3>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="p-3 mborder rounded testimonio testimonio-vip">
+                    <h4 class="h6 mb-1">Ana (VIP)</h4>
+                    <p class="mb-0">"Los termos son de calidad y el diseño está muy bonito. ¡Me encantan!"</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="p-3 mborder rounded testimonio testimonio-regular">
+                    <h4 class="h6 mb-1">Luis (Regular)</h4>
+                    <p class="mb-0">"Gran variedad de diseños y colores. Siempre encuentro lo que busco."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- WhatsApp con mensaje preescrito -->
+<a href="https://wa.me/5217209255892?text=Hola%20quiero%20más%20información" 
+   class="whatsapp-float" 
+   target="_blank" 
+   rel="noopener" 
+   aria-label="Chatea por WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+
+</main>
+
+<footer 
+class="bg-dark text-center text-white py-3 mt-5">
+    © 2026 AMADIX & Co. Síguenos en:
+    <div class="mt-4">
+        <a href="https://www.instagram.com/crochet_amadixco"
+           target="_blank"
+           rel="noopener"
+           class="text-white me-3 instagram-icon"
+           aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+</footer>
+
+<!-- MODAL AVISO (AL FINAL DEL BODY) -->
+<div class="modal fade" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalAvisoLabel">Aviso importante</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Envíos gratis a San Diego Alcalá,Temoaya y Villa Cuauhtémoc. 🎉
+            </div>
+            <div class="modal-body">
+                Envío a otras ubicaciones tiene un costo adicional, pregunta antes de hacer tu pedido... 🎁
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                <a href="#catalogo" class="btn btn-primary btn-sm">Ver productos</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

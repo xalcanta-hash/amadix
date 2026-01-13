@@ -1,0 +1,243 @@
+/* ===============================
+   HOJA DE ESTILOS HOODIE STYLE - COMPLETA
+   Paleta cálida rosa-blanco
+=============================== */
+
+/* 1. Variables de color */
+:root {
+    --bs-body-bg: #fff5f5;        /* Fondo principal cálido */
+    --bs-body-color: #3a3a3a;     /* Texto general */
+    --bs-primary: #ce7095;        /* Color principal (botones, links) */
+    --bs-secondary: #ffb2c1;      /* Color secundario (sombras, títulos) */
+    --bs-warning: #ffdbd7;        /* Banners / alertas suaves */
+    --bs-info: #ffb2c1;           /* Info secundaria */
+    --bs-success: #ce7095;        /* Botones acción */
+    --bs-dark: #855e6e;           /* Footer / header */
+    --bs-border-radius: 0.5rem;   /* Bordes redondeados */
+    --bs-border-color: #ffdbd7;   /* Bordes cards / inputs */
+    --bs-font-sans-serif: 'Inter', sans-serif;
+}
+
+/* ===============================
+   BODY Y TIPOGRAFÍA
+=============================== */
+body {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    font-family: var(--bs-font-sans-serif);
+    line-height: 1.7;
+}
+
+/* ===============================
+   HEADER
+=============================== */
+header h1.titulo-principal {
+    color: var(--bs-primary);
+    text-shadow: 3px 3px 0 var(--bs-secondary);
+    font-size: 4rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+header .lead {
+    color: #855e6e;
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+/* ===============================
+   BANNER
+=============================== */
+#banner {
+    background-color: var(--bs-warning);
+    color: #3a3a3a;
+    border: 3px solid var(--bs-primary);
+    border-radius: var(--bs-border-radius);
+    padding: 1rem 1.5rem;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+#banner p {
+    margin: 0;
+    font-weight: 600;
+}
+#btnPromo {
+    transition: transform 0.2s ease;
+}
+#btnPromo:hover {
+    transform: scale(1.05);
+}
+
+/* ===============================
+   NAV-PILLS / TABS
+=============================== */
+.nav-pills .nav-link {
+    color: var(--bs-primary);
+}
+.nav-pills .nav-link.active {
+    background-color: var(--bs-primary);
+    color: #fff;
+    box-shadow: 3px 3px 0 var(--bs-secondary);
+}
+
+/* ===============================
+   CARDS
+=============================== */
+.card {
+    background-color: #ffffff;
+    border: 1px solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card:hover {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0.5rem 1rem rgba(206, 112, 149, 0.35);
+    transform: translateY(-5px);
+}
+.card img {
+    border-top-left-radius: var(--bs-border-radius);
+    border-top-right-radius: var(--bs-border-radius);
+}
+
+/* ===============================
+   FORMULARIOS
+=============================== */
+input, select, textarea {
+    border-radius: var(--bs-border-radius);
+    border: 1px solid var(--bs-border-color);
+}
+input:focus, select:focus, textarea:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 5px rgba(206,112,149,0.4);
+}
+.form-label {
+    font-weight: 600;
+}
+button {
+    border-radius: var(--bs-border-radius);
+    transition: transform 0.2s ease;
+}
+button:hover {
+    transform: scale(1.03);
+}
+
+/* ===============================
+   CARRITO INTERACTIVO
+=============================== */
+#listaCarrito .list-group-item {
+    transition: background-color 0.3s ease-in-out, opacity 0.3s ease, transform 0.3s ease;
+    font-weight: 500;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.list-group-item.list-group-item-success {
+    animation: fadeIn 0.3s ease-out;
+}
+@keyframes fadeOut {
+    from { opacity: 1; transform: translateX(0); }
+    to { opacity: 0; transform: translateX(10px); }
+}
+.list-group-item.list-group-item-danger {
+    background-color: var(--bs-dark) !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Mensajes carrito */
+#mensajeAccion {
+    font-weight: 600;
+    border-radius: var(--bs-border-radius);
+    transition: background-color 0.3s, color 0.3s;
+}
+#mensajeAccion.alert-success {
+    --bs-alert-bg: rgba(206,112,149,0.15);
+    --bs-alert-color: var(--bs-primary);
+    --bs-alert-border-color: var(--bs-primary);
+}
+#mensajeAccion.alert-danger {
+    --bs-alert-bg: #f8d7da;
+    --bs-alert-color: #842029;
+}
+
+/* ===============================
+   WHATSAPP FLOTANTE
+=============================== */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--bs-primary);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 8px rgba(133,94,110,0.4);
+    z-index: 1055;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.whatsapp-float:hover {
+    background-color: #855e6e;
+    transform: scale(1.08);
+}
+
+/* ===============================
+   TESTIMONIOS
+=============================== */
+.testimonio {
+    border: 1px solid var(--bs-border-color);
+    background-color: #fff;
+    border-radius: var(--bs-border-radius);
+    padding: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.testimonio:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.3rem 0.6rem rgba(206,112,149,0.25);
+}
+.testimonio-vip h4 { color: var(--bs-primary); font-weight: 700; }
+
+/* ===============================
+   FOOTER
+=============================== */
+footer {
+    background-color: var(--bs-dark);
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+footer a { color: #fff; transition: color 0.2s ease; }
+footer a:hover { color: var(--bs-primary); text-decoration: none; }
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+@media (max-width: 768px) {
+    header h1.titulo-principal { font-size: 3rem; }
+    #banner { font-size: 0.95rem; padding: 0.8rem 1rem; }
+}
+@media (max-width: 575.98px) {
+    footer { padding-bottom: 84px; }
+}
+
+/* ===============================
+   ACCESIBILIDAD
+=============================== */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+}
+
+.btn-contacto {
+    background-color: hwb(309 67% 8%); /* color claro, tipo gris */
+    color: #333; /* color del texto */
+    border: 1px solid #ccc; /* opcional: borde suave */
+}
+
+.btn-contacto:hover {
+    background-color: #9ac6f3; /* más oscuro al pasar el mouse */
+}

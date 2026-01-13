@@ -1,0 +1,146 @@
+[
+    {"modelo":"Termo Azul cielo 355ml",
+    "nombre":"Termo Azul cielo 355ml",
+    "descripcion":"Mantén tu bebida caliente o fría.",
+    "precio":330,"stock":1,"imagen":"Azul cielo chico.jpg"},
+
+    {"modelo":"Termo Azul cielo 591ml",
+    "nombre":"Termo Azul cielo 500ml",
+    "descripcion":"Diseño elegante y funcional.",
+    "precio":350,"stock":1,"imagen":"Azul cielo mediano.jpg"},
+
+    {"modelo":"Azul marino 355ml",
+    "nombre":"Termo Azul marino 355ml",
+    "descripcion":"Perfecto para café o té.",
+    "precio":330,"stock":1,"imagen":"Azul marino chico.jpg"},
+
+    {"modelo":"Termo Azul marino 591ml",
+    "nombre":"Termo Azul marino 591ml",
+    "descripcion":"Diseño elegante y funcional.",
+    "precio":350,"stock":1,"imagen":"Azul marino mediano.jpg"},
+
+    {"modelo":"Termo Beige 355ml",
+    "nombre":"Termo Beige 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Beige chico.jpg"},
+
+    {"modelo":"Termo Blanco 355ml",
+    "nombre":"Termo Blanco 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Blanco chico.jpg"},
+
+    {"modelo":"Termo Blanco 355ml",
+    "nombre":"Termo Blanco 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Blanco mediano.jpg"},
+
+    {"modelo":"Termo Blanco 710ml",
+    "nombre":"Termo Blanco 710ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":370,"stock":1,"imagen":"Blanquito.jpg"},
+
+    {"modelo":"Termo de crezas 945ml",
+    "nombre":"Termo de crezas 945ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":400,"stock":1,"imagen":"Cerezas.jpg"},
+
+    {"modelo":"Termo de Kitty 945ml",
+    "nombre":"Termo de Kitty 945ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":400,"stock":1,"imagen":"Estampado de kitty.jpg"},
+
+    {"modelo":"Termo de Flores 945ml",
+    "nombre":"Termo de Flores 945ml",
+    "descripcion":"Colores alegres para tu día.",
+    "precio":400,"stock":1,"imagen":"Florecitas.jpg"},
+
+    {"modelo":"Termo Gris 355ml",
+    "nombre":"Termo Gris 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Gris.jpg"},
+
+    {"modelo":"Termo Kuromi 945ml",
+    "nombre":"Termo Kuromi 945ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":400,"stock":1,"imagen":"Kurami.jpg"},
+
+    {"modelo":"Termo de moños 945ml",
+    "nombre":"Termo de moños 945ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":400,"stock":1,"imagen":"Moñitos grandes.jpg"},
+
+    {"modelo":"Termo Moños 945ml",
+    "nombre":"Termo Moños 945ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":400,"stock":1,"imagen":"moñitos.jpg"},
+
+    {"modelo":"Termo Morado 710ml",
+    "nombre":"Termo Morado 710ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":370,"stock":1,"imagen":"Morado.jpg"},
+
+    {"modelo":"Termo Negro 355ml",
+    "nombre":"Termo Negro 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Negro chico.jpg"},
+
+    {"modelo":"Termo Negro 591ml",
+    "nombre":"Termo Negro 591ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":350,"stock":1,"imagen":"Negro mediano.jpg"}, 
+
+    {"modelo":"Termo Rosa 710ml",
+    "nombre":"Termo Rosa 710ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":370,"stock":1,"imagen":"Owala chico rosa.jpg"},
+
+    {"modelo":"Termo Rojo 355ml",
+    "nombre":"Termo Rojo 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Rojo chico.jpg"},
+
+    {"modelo":"Termo Rosa 355ml",
+    "nombre":"Termo Rosa 355ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":330,"stock":1,"imagen":"Rosa chico.jpg"},
+
+    {"modelo":"Termo Rosa 591ml",
+    "nombre":"Termo Rosa 591ml",
+    "descripcion": "Algo único y alegre",
+    "precio":350,"stock":1,"imagen":"Rosa mediano.jpg"},
+
+    {"modelo":"Stanley palo de rosa 1.2L",
+    "nombre":"Stanley palo de rosa 1.2L",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":430,"stock":1,"imagen":"Stanley palo de rosa.jpg"},
+
+    {"modelo":"Stanley rosa 1.2L",
+    "nombre":"Stanley rosa 1.2L",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":430,"stock":1,"imagen":"Stanley Rosa liso.jpg"},
+
+    {"modelo":"Stanley stitch 1.2L",
+    "nombre":"Stanley stitch 1.2L",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":430,"stock":1,"imagen":"Stanley stich.jpg"},
+     
+    {"modelo": "Termo vaquero 945ml",
+    "nombre":"Termo vaquero 945ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":400,"stock":1,"imagen":"Termo vaquero.jpg"},
+
+    {"modelo":"Termo verde claro 591ml",
+    "nombre":"Termo verde claro 591ml",
+    "descripcion": "Colores vibrantes para tu día.",
+    "precio":350,"stock":1,"imagen":"Verde mediano.jpg"},
+
+    {"modelo":"Termo Verde 710ml",
+    "nombre":"Termo Verde 710ml",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":370,"stock":1,"imagen":"Verde claro.jpg"},
+
+    {"modelo":"Termo Owala Blanco 1.2L",
+    "nombre":"Termo Owala Blanco 1.2L",
+    "descripcion":"Colores vibrantes para tu día.",
+    "precio":450,"stock":1,"imagen":"Owala blanco.jpg"}
+]    
